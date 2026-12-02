@@ -1,5 +1,3 @@
-# Sessió 9: 
-
 ## Diagnòstic
 
 ### Què passa?
